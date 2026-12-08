@@ -25,6 +25,7 @@ I enjoy building AI-powered applications, backend systems, and data-driven solut
 - Natural Language Processing (NLP)
 
 ### Backend
+- FastAPI
 - Flask
 - REST APIs
 
