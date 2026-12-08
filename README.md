@@ -1,8 +1,8 @@
 # Hi 👋, I'm Anshuk Swarnkar
 
-🚀 AI & Backend Developer  
-📊 BS in Data Science @ IIT Madras  
-🎓 B.Tech in Chemical Engineering @ BIT Sindri
+AI & Backend Developer  
+BS in Data Science @ IIT Madras  
+B.Tech in Chemical Engineering @ BIT Sindri
 
 I enjoy building AI-powered applications, backend systems, and data-driven solutions. My interests include Machine Learning, NLP, Agentic AI, and scalable Python applications.
 
