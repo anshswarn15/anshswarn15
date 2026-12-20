@@ -101,39 +101,11 @@ I'm passionate about building intelligent applications, AI agents, and scalable 
 
 ---
 
-## 🔥 Contribution Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=anshswarn15&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
 ## 📅 Contribution Activity Graph
 
 <div align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=anshswarn15&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
-</div>
-
----
-
-<!-- ===================== FEATURED PROJECTS ===================== -->
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/anshswarn15/MultiAgent-ResearchSystem">
-  <img src="https://github.com/anshswarn15/MultiAgent-ResearchSystem" />
-</a>
-
-<a href="https://github.com/anshswarn15/SteelSense-AI">
-  <img src="https://github.com/anshswarn15/SteelSense-AI" />
-</a>
 
 </div>
 
