@@ -6,6 +6,11 @@
 
 <h3>Building Intelligent Applications with AI, LLMs & Backend Engineering 🚀</h3>
 
+<p>
+  <img src="https://komarev.com/ghpvc/?username=anshswarn15&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/anshswarn15?label=Followers&style=flat&color=blue" alt="Followers"/>
+</p>
+
 <a href="https://github.com/anshswarn15">
   <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
 </a>
@@ -100,45 +105,7 @@ I'm passionate about building intelligent applications, AI agents, and scalable 
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=anshswarn15&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 📅 Contribution Activity Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=anshswarn15&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
-</div>
-
----
-
-<!-- ===================== FEATURED PROJECTS ===================== -->
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/anshswarn15/single-ai-agent">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=anshswarn15&repo=single-ai-agent&theme=tokyonight&hide_border=true" />
-</a>
-
-<a href="https://github.com/anshswarn15/datapilot-aianalyst">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=anshswarn15&repo=datapilot-aianalyst&theme=tokyonight&hide_border=true" />
-</a>
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=anshswarn15&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" width="100%" />
+<img src="https://streak-stats.demolab.com?user=anshswarn15&theme=tokyonight&hide_border=true&hide_current_streak=true&hide_longest_streak=true" />
 
 </div>
 
