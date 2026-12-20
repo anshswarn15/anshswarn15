@@ -6,11 +6,6 @@
 
 <h3>Building Intelligent Applications with AI, LLMs & Backend Engineering 🚀</h3>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=anshswarn15&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/anshswarn15?label=Followers&style=flat&color=blue" alt="Followers"/>
-</p>
-
 <a href="https://github.com/anshswarn15">
   <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
 </a>
