@@ -33,8 +33,8 @@ I'm passionate about building intelligent applications, AI agents, and scalable 
 - 🌱 Exploring **Production-Ready AI Agent Applications**.
 - 🤖 Interested in LLMs, Agentic AI, RAG, and AI Engineering.
 - ⚙️ Experienced in developing backend applications using Python and Flask/FastAPI.
-- 🧠 Continuously improving my problem-solving and system design skills.
-- 🎓 B.Tech Chemical Engineering | BIT Sindri.
+- 🧠 Continuously improving my problem-solving.
+- 🎓 B.Tech | BIT Sindri.
 - 📫 Reach me at: [**anshukswarnkar559@gmail.com**](mailto:anshukswarnkar559@gmail.com)
 
 ---
