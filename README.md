@@ -127,12 +127,12 @@ I'm passionate about building intelligent applications, AI agents, and scalable 
 
 <div align="center">
 
-<a href="https://github.com/anshswarn15/single-ai-agent">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=anshswarn15&repo=single-ai-agent&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/anshswarn15/MultiAgent-ResearchSystem">
+  <img src="https://github.com/anshswarn15/MultiAgent-ResearchSystem" />
 </a>
 
-<a href="https://github.com/anshswarn15/datapilot-aianalyst">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=anshswarn15&repo=datapilot-aianalyst&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/anshswarn15/SteelSense-AI">
+  <img src="https://github.com/anshswarn15/SteelSense-AI" />
 </a>
 
 </div>
