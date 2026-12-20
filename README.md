@@ -75,19 +75,6 @@ I'm passionate about building intelligent applications, AI agents, and scalable 
 
 ---
 
-<!-- ===================== GITHUB OVERVIEW ===================== -->
-
-## 📊 GitHub Overview
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/anshswarn15&query=$.public_repos&label=Public%20Repos&style=for-the-badge&logo=github" />
-<img src="https://img.shields.io/github/followers/anshswarn15?style=for-the-badge&logo=github&label=Followers" />
-
-</div>
-
----
-
 <!-- ===================== GITHUB ANALYTICS ===================== -->
 
 ## 📈 GitHub Analytics
